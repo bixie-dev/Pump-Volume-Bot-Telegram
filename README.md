@@ -158,9 +158,4 @@ This bot automates the process of buying and selling tokens on the Solana blockc
 
 Enjoy your trading! 🚀📈
 
-
-
-## 📬 Contact Me
-
-- Telegram: [@xtoshi999](https://t.me/xtoshi999)
 ### 🌹 You're always welcome! 🌹
